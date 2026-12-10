@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Тексты приложения. Название под иконкой на телефоне: -->
+<resources>
+    <string name="app_name">Переводчик</string>
+</resources>

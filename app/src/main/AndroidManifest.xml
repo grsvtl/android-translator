@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AndroidManifest.xml — "паспорт" приложения: название, иконка, экраны, разрешения. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Доступ к микрофону. Дополнительно спрашиваем у пользователя при первом нажатии "Слушать". -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Чтобы приложение "видело" системный сервис распознавания речи (требование Android 11+). -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <!-- Главный экран. exported=true + LAUNCHER = иконка в меню телефона -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,23 @@
+# Файлы, которые не нужно хранить в git
+.gradle/
+build/
+/app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+# Собранные APK
+/apk/
+*.apk
+
+# Ключ подписи release — хранить отдельно, не в git
+keystore/
+keystore.properties
+*.jks
+*.aab
+*.keystore
+keystore*.zip
